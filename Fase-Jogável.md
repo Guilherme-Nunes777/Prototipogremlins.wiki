@@ -1,5 +1,3 @@
-
-Fase Jogável
 ## 1. Apresentação
 
 A Fase Jogável é a principal parte de **Gremlins: Night Light**, sendo o momento em que o jogador participa diretamente da experiência proposta pelo projeto.
