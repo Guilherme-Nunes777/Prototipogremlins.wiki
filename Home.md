@@ -130,9 +130,13 @@ Ele funcionará como ponto de entrada para o jogo, permitindo que o jogador inic
 
 O menu também será o ponto para o qual o jogador retornará depois que os créditos forem exibidos ao perder todas as vidas.
 
+---
+
 ## Esboço original no papel
 
 <img width="1600" height="1200" alt="7db5b2ef-dab9-46f2-b180-f8bb4399c461" src="https://github.com/user-attachments/assets/fd202ac4-0351-4ae4-bb21-bd2eb4f5eb58" />
+
+---
 
 ## Representação visual gerada por IA
  
@@ -150,9 +154,13 @@ A iluminação reduzida do ambiente fará com que a lanterna seja essencial para
 
 Ao acertar um Gremlin com a luz, o inimigo será eliminado e a pontuação aumentará. Ao utilizar a lanterna incorretamente, o jogador perderá uma vida.
 
+---
+
 ## Esboço original no papel
 
 <img width="1600" height="1200" alt="2f0c9be6-fb2e-452f-98d2-5ab1f1d8e0a3 (1)" src="https://github.com/user-attachments/assets/f40a2fcd-593f-4be2-b028-6caf1a04e728" />
+
+---
 
 ## Representação visual gerada por IA
  
@@ -168,9 +176,13 @@ Ela apresentará as informações relacionadas aos responsáveis pelo desenvolvi
 
 Após a exibição dos créditos, o jogo retornará automaticamente ao **Menu Inicial**, permitindo que o jogador inicie uma nova partida.
 
+---
+
 ## Esboço original no papel
 
 <img width="1600" height="976" alt="image" src="https://github.com/user-attachments/assets/048b337e-f73d-4363-9310-57d0e255db0a" />
+
+---
 
 ## Representação visual gerada por IA
  
