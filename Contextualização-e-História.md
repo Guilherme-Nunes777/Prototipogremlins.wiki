@@ -1,5 +1,3 @@
-# História e Contextualização
-
 ## O universo de Gremlins
 
 **Gremlins: Night Light** é um jogo inspirado no universo de **Gremlins**, filme lançado originalmente em **1984** e lançado no Brasil em **1985**.
