@@ -82,28 +82,6 @@ Posteriormente, a representação visual servirá como referência para a constr
 
 ---
 
-## Esboço original no papel
-
-O primeiro planejamento visual da fase será apresentado por meio do desenho realizado pela dupla.
-
-Esse esboço demonstra a ideia inicial do ambiente e sua composição em perspectiva, servindo como base para o desenvolvimento das demais representações visuais.
-
-<img width="1600" height="1200" alt="2f0c9be6-fb2e-452f-98d2-5ab1f1d8e0a3" src="https://github.com/user-attachments/assets/537ecc0f-1ab3-4223-98af-89e1ed99371d" />
-
----
-
-## Representação visual gerada por IA
-
-Depois do desenvolvimento do esboço, será apresentada uma representação visual criada com auxílio de inteligência artificial.
-
-A imagem deverá utilizar o desenho como referência para representar o cenário de maneira mais próxima da aparência que se pretende alcançar no jogo.
-
-Essa imagem não substitui o esboço original. Ela funciona como uma etapa intermediária do planejamento visual, mostrando como as ideias presentes no desenho podem ser transformadas em um ambiente visualmente mais elaborado.
-
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/36e9c4b4-4cdc-477a-826d-4ab5a002c9be" />
-
----
-
 ## Cena jogável
 
 A cena jogável será construída utilizando o planejamento apresentado no esboço e a representação visual como referências.
