@@ -82,16 +82,6 @@ Posteriormente, a representação visual servirá como referência para a constr
 
 ---
 
-## Cena jogável
-
-A cena jogável será construída utilizando o planejamento apresentado no esboço e a representação visual como referências.
-
-O ambiente será predominantemente escuro para destacar a iluminação da lanterna. O jogador poderá se movimentar pelo cenário enquanto procura os Gremlins escondidos.
-
-A composição da fase deverá preservar a perspectiva planejada no desenho, adaptando os elementos para o ambiente do jogo.
-
----
-
 # Telas principais
 
 O jogo será organizado principalmente em **três telas**: o **Menu Inicial**, a **Fase Jogável** e os **Créditos**.
