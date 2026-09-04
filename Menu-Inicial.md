@@ -1,5 +1,3 @@
-# Menu Inicial
-
 ## 1. Apresentação
 
 O Menu Inicial é a primeira tela apresentada ao jogador ao iniciar o jogo **Gremlins: Night Light**. Sua função é apresentar o projeto e permitir que o jogador escolha quando iniciar a experiência.
